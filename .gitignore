@@ -1,0 +1,6 @@
+build/
+build_sh/
+out_*.png
+__pycache__/
+.claude/settings.local.json
+dist/
