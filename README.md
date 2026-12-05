@@ -36,8 +36,11 @@ Needs [beebasm](https://github.com/stardot/beebasm).
 
 ## Status
 
-Works on real hardware. There are also emulator tests under py65, using a fake
-OS and an LC-10 model (`test/`).
+Tested on real hardware in MODE 2 only. The other modes, and the shadow
+version `DUMPSH`, have only been tested under py65 with a fake OS and an LC-10
+model (`test/`). Assumptions still to check on a real machine: MODE 3/6 rows
+map from y=1023 in steps of 4; OSBYTE &06 returns the old value in X; VDU
+variables 8-11 are the text window (used in MODE 7 only).
 
 ## Licence
 
