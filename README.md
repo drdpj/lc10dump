@@ -11,6 +11,11 @@ Works in MODEs 0-7 and the shadow modes 128-135.
   flash, double height, conceal and hold graphics are ignored.
 * Output is 640 dots wide (8 in, 80 dpi), each screen row 2 dots tall.
 
+## Download
+
+Get `lc10dump.ssd` (DFS disc image with `DUMP` and `DUMPSH`) from the
+[latest release](https://github.com/drdpj/lc10dump/releases/latest).
+
 ## Use
 
     *DUMP                       dump the screen as it is
